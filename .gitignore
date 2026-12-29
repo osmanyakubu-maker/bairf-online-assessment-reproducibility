@@ -1,0 +1,14 @@
+# Keep private student-level records and raw exports out of Git.
+data/
+private/
+raw/
+*.xlsx
+*.xls
+*.rar
+*.sav
+*.zip
+*.csv
+!outputs/*.csv
+__pycache__/
+.venv/
+recreated_outputs/

@@ -1,0 +1,21 @@
+{
+  "n_students": 272,
+  "n_records": 544,
+  "item_mean_gain_pp": 14.080882352941176,
+  "item_bootstrap_CI": [
+    11.825980392156863,
+    16.39705882352941
+  ],
+  "positive_items": 28,
+  "negative_items": 2,
+  "holm_significant_items": 20,
+  "best_k_by_silhouette": 6,
+  "software": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8"
+  }
+}

@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this research software or supporting outputs, please cite this release."
+title: "BAIRF: Online Assessment Reproducibility Package"
+type: software
+version: "1.0.0"
+date-released: "2026-12-29"
+authors:
+  - family-names: Yakubu
+    given-names: Osman
+    affiliation: Garden City University, Kumasi, Ghana
+    orcid: "https://orcid.org/0000-0001-5753-0537"
+  - family-names: Kanzoni
+    given-names: Issifu Damba
+    affiliation: Garden City University, Kumasi, Ghana
+  - family-names: Hussein
+    given-names: Muftawu
+    affiliation: Garden City University, Kumasi, Ghana
+  - family-names: Effah
+    given-names: Esther Asantewaa
+    affiliation: Garden City University, Kumasi, Ghana
+doi: "10.5281/zenodo.25762050"
+repository-code: "https://github.com/osmanyakubu-maker/bairf-online-assessment-reproducibility"
+license: MIT
+keywords:
+  - behavioural analytics
+  - online assessment
+  - academic integrity
+  - unsupervised learning
+  - reproducibility

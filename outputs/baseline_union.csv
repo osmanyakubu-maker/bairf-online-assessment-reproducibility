@@ -1,0 +1,3 @@
+comparison,baseline_n,bari_n,shared,bari_only,baseline_only
+Union of three distance baselines,37,28,26,2,11
+Intersection of three distance baselines,22,28,21,7,1
